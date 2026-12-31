@@ -93,8 +93,8 @@ App id `com.gorrr.mysterywatch.native` on both platforms, so it never overwrites
 ### Installation and first run
 
 ```bash
-git clone https://github.com/GoRRRuslan/boxConceptOfProof-3
-cd boxConceptOfProof-3
+git clone https://github.com/GoRRRuslan/react-native-3d-native-modules
+cd react-native-3d-native-modules
 
 # Install dependencies (there is no 3D package to download: the 3D code is in modules/mystery-scene)
 yarn install
@@ -454,7 +454,7 @@ Environment variables (build time): `EXPO_PUBLIC_SHOW_PERFORMANCE=1` (FPS overla
 ## 9. Project Structure
 
 ```
-boxConceptOfProof-3/
+react-native-3d-native-modules/
 ├── CLAUDE.md                         # project rules (adapted from the reference app)
 ├── app.config.ts                     # Expo config (dynamic; plugins incl. the Android application id)
 ├── babel.config.js · eslint.config.mjs · .prettierrc.json

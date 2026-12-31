@@ -5,10 +5,10 @@ Pod::Spec.new do |s|
   s.description    = 'A pure native 3D view: loads the GLB, owns the per-frame loop, places the boxes from the scroll offset.'
   s.license        = { :type => 'MIT' }
   s.author         = 'Mystery Watch'
-  s.homepage       = 'https://github.com/GoRRRuslan/boxConceptOfProof-3'
+  s.homepage       = 'https://github.com/GoRRRuslan/react-native-3d-native-modules'
   s.platforms      = { :ios => '16.4' }
   s.swift_version  = '5.9'
-  s.source         = { git: 'https://github.com/GoRRRuslan/boxConceptOfProof-3.git' }
+  s.source         = { git: 'https://github.com/GoRRRuslan/react-native-3d-native-modules.git' }
   s.static_framework = true
 
   s.dependency 'ExpoModulesCore'
